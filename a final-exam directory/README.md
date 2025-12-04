@@ -1,0 +1,1 @@
+Dear Professor, I am not sure Is this correct or not. But am try my best. In this final part 3. I have a little confuse. So I cant make the last output be oop. I do everything follow the question except what I dont know. But I think your question is so fun. Thank you for funny exam professor
